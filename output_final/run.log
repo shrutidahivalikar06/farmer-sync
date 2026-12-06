@@ -1,0 +1,24 @@
+15:34:05 INFO    Catalogue: 814 product rows (374 excluded, 3 blank) in 269 parent products
+15:34:05 INFO    Farmer extract: 9 lines
+15:34:05 INFO    farmer row 2   Cauliflower, 1 pc      -> UNMATCHED No catalogue product is similar enough (best score 58.3)
+15:34:05 INFO    farmer row 3   Palak                  -> UPDATED   Palak / Spinach - Natural / - (row 89)
+15:34:05 INFO    farmer row 4   Yellow Capsicum        -> UPDATED   Yellow Capsicum - Natural / ढाई सौ ग्राम (row 517)
+15:34:05 INFO    farmer row 5   Lettuce Green          -> UNMATCHED No catalogue product is similar enough (best score 37.5)
+15:34:05 INFO    farmer row 6   Mint Leaves            -> UNMATCHED No catalogue product is similar enough (best score 55.4)
+15:34:05 INFO    farmer row 7   Raw Banana             -> UPDATED   Raw Banana (For Curry) - Natural / एक (row 527)
+15:34:05 INFO    farmer row 8   Papaya                 -> UPDATED   Papaya / 950 - 1050 gm (row 522)
+15:34:05 INFO    farmer row 9   Beetroot Ooty          -> UNMATCHED No catalogue product is similar enough (best score 53.3)
+15:34:05 INFO    farmer row 10  Rose Apple             -> REVIEW    Product 'Rose Apple/Panneer - Natural' matched (score 100.0) but no variant has the farmer's pack size (0.25 kg). Catalogue variants: row 68: 22000 [आधा किलो; 500 weight]; row 69: 22001 [एक किलो; 1000 weight]
+15:34:06 INFO    ------------------------------------------------------------
+15:34:06 INFO    Run time                                             2026-12-06 15:34:06
+15:34:06 INFO    Product file                                         Product_Details_XL.xlsx
+15:34:06 INFO    Farmer file                                          Farmer_Extract_XL.xlsx
+15:34:06 INFO    Farmer lines read                                    9
+15:34:06 INFO    Updated                                              4
+15:34:06 INFO    Needs manual review                                  1
+15:34:06 INFO    Unmatched (additional products)                      4
+15:34:06 INFO    Skipped                                              0
+15:34:06 INFO    Catalogue cells changed                              12
+15:34:06 INFO    Integrity check (only price/MRP/stock cells changed) PASSED
+15:34:06 INFO    Updated product file                                 output_final\Product_Details_XL_Updated.xlsx
+15:34:06 INFO    Report                                               output_final\Update_Report.xlsx
